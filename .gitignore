@@ -1,4 +1,7 @@
 node_modules/
 .next/
 .env*
+!.env.example
 .DS_Store
+characters/*/memory.json
+*.log
